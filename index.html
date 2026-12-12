@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheru Bhai Bank — Kids' Pretend Money</title>
+  <meta name="description" content="A playful pretend bank for kids. Explore money, savings, and fun rewards in a safe fictional demo.">
+  <meta name="theme-color" content="#102a43">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-ribbon">PRETEND BANK • FOR FUN ONLY • NO REAL MONEY</div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Sheru Bhai Bank home">
+        <span class="brand-mark">SB<span>✦</span></span>
+        <span><strong>Sheru Bhai</strong><small>Kids' Bank</small></span>
+      </a>
+      <div class="profile">
+        <div class="avatar">🦁</div>
+        <div><strong>Little Banker</strong><small>Junior Member</small></div>
+        <span class="online-dot"></span>
+      </div>
+      <nav>
+        <a class="active" href="#overview"><span>▦</span> Overview</a>
+        <a href="#wallet"><span>💰</span> My Wallet</a>
+        <a href="#goals"><span>⭐</span> Savings Goals</a>
+        <a href="#rewards"><span>🎁</span> Rewards</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="safe-card"><span>🛡️</span><strong>Just pretend money</strong><p>This playful demo doesn't use real accounts or payments.</p></div>
+        <div class="sidebar-footer">Made for imagination <span>♥</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><p class="eyebrow">SUNDAY, MONEY MAGIC DAY</p><h1>Hey, Little Banker! <span>👋</span></h1><p class="subhead">Your money kingdom is looking extra shiny today.</p></div>
+        <button class="top-button" id="bonusBtn">✨ Get a bonus</button>
+      </header>
+
+      <section class="hero" id="overview">
+        <div class="hero-copy">
+          <div class="pill">🦁 SHERU'S SUPER SAVER CLUB</div>
+          <h2>Your imagination.<br><em>Unlimited money.</em></h2>
+          <p>Dream big, save pretend coins, and become the boss of your own little money world.</p>
+          <button class="light-button" id="exploreBtn">Explore my wallet <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="spark s1">✦</div><div class="spark s2">✧</div>
+          <div class="coin coin-back">S</div><div class="coin coin-mid">★</div>
+          <div class="money-stack"><div class="bill bill1"></div><div class="bill bill2"></div><div class="bill bill3"><span>SHERU</span><b>∞</b><small>FUN MONEY</small></div></div>
+          <div class="lion-bubble">🦁</div>
+        </div>
+      </section>
+
+      <section class="stats" id="wallet">
+        <article class="stat-card balance-card"><div class="stat-top"><span>My pretend balance</span><span class="icon-box purple">💸</span></div><div class="amount">∞ <small>FUN COINS</small></div><div class="stat-note"><span class="green">↗ Unlimited!</span> <span>in Sheru's game world</span></div></article>
+        <article class="stat-card"><div class="stat-top"><span>Saved this week</span><span class="icon-box yellow">🐷</span></div><div class="amount">$1,250 <small>FUN</small></div><div class="stat-note"><span class="green">+250 coins</span> <span>from pretend chores</span></div></article>
+        <article class="stat-card"><div class="stat-top"><span>My level</span><span class="icon-box blue">🚀</span></div><div class="amount">Level 7 <small>SUPER SAVER</small></div><div class="progress"><span></span></div><div class="stat-note">Almost a Money Master!</div></article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel goals-panel" id="goals">
+          <div class="panel-heading"><div><h3>My savings goals</h3><p>Big dreams start with little steps.</p></div><button class="text-button" id="newGoalBtn">+ New goal</button></div>
+          <div class="goal-list">
+            <div class="goal"><div class="goal-emoji purple-bg">🎮</div><div class="goal-info"><strong>Gaming Station</strong><small>Goal: 5,000 fun coins</small><div class="goal-progress"><span style="width:78%"></span></div></div><div class="goal-percent">78%</div></div>
+            <div class="goal"><div class="goal-emoji yellow-bg">🚲</div><div class="goal-info"><strong>Super Cool Bicycle</strong><small>Goal: 3,000 fun coins</small><div class="goal-progress"><span style="width:54%"></span></div></div><div class="goal-percent">54%</div></div>
+            <div class="goal"><div class="goal-emoji green-bg">🐶</div><div class="goal-info"><strong>Pet Adventure</strong><small>Goal: 1,500 fun coins</small><div class="goal-progress"><span style="width:32%"></span></div></div><div class="goal-percent">32%</div></div>
+          </div>
+        </article>
+        <article class="panel activity-panel">
+          <div class="panel-heading"><div><h3>Money adventures</h3><p>Your latest pretend activity</p></div><span class="more">•••</span></div>
+          <div class="activity"><span class="activity-icon mint">🧹</span><div><strong>Room tidy-up</strong><small>Today · Chore reward</small></div><b class="positive">+250</b></div>
+          <div class="activity"><span class="activity-icon peach">🍪</span><div><strong>Cookie shop</strong><small>Yesterday · Fun purchase</small></div><b class="negative">−80</b></div>
+          <div class="activity"><span class="activity-icon lilac">🎯</span><div><strong>Bonus challenge</strong><small>Yesterday · Game reward</small></div><b class="positive">+500</b></div>
+          <div class="activity"><span class="activity-icon blue-bg">📚</span><div><strong>Reading time</strong><small>2 days ago · Star reward</small></div><b class="positive">+100</b></div>
+        </article>
+      </section>
+
+      <section class="bottom-banner" id="rewards"><div class="banner-icon">🏆</div><div><strong>You're doing amazing, Little Banker!</strong><p>Keep learning, dreaming, and saving pretend coins. Sheru Bhai is cheering for you.</p></div><button id="rewardBtn">Open surprise <span>→</span></button></section>
+      <footer>© Sheru Bhai Kids' Bank <span>Fictional demo website — no real banking, accounts, or transactions.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
